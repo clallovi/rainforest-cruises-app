@@ -1,0 +1,109 @@
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400&family=Inter:wght@400;500;600;700&display=swap');
+*{margin:0;padding:0;box-sizing:border-box;}
+:root{--g1:#0D3B2A;--g2:#1A5C3E;--gold:#C9973A;--border:rgba(30,80,50,0.12);}
+body{background:#ddd8d0;display:flex;justify-content:center;padding:32px 16px 48px;font-family:'Inter',sans-serif;min-height:100vh;}
+.pw{display:flex;flex-direction:column;align-items:center;gap:16px;}
+.plbl{font-size:11px;font-weight:600;color:#999;letter-spacing:0.1em;text-transform:uppercase;}
+.phone{width:340px;height:736px;background:#0a0a0a;border-radius:52px;padding:10px;box-shadow:0 0 0 1px #333,0 0 0 2px #1a1a1a,inset 0 0 0 1px #444,0 40px 100px rgba(0,0,0,0.4);position:relative;flex-shrink:0;}
+.pi{width:100%;height:100%;border-radius:44px;overflow:hidden;background:#fff;display:flex;flex-direction:column;position:relative;}
+.side{position:absolute;background:#1a1a1a;border-radius:2px;}
+.side.v1{left:-11px;top:120px;width:4px;height:36px;}.side.v2{left:-11px;top:168px;width:4px;height:56px;}.side.v3{left:-11px;top:234px;width:4px;height:56px;}.side.pw2{right:-11px;top:168px;width:4px;height:72px;}
+.stbar{background:var(--g1);height:44px;display:flex;align-items:center;padding:12px 20px 0;justify-content:space-between;flex-shrink:0;}
+.stt{font-size:15px;font-weight:600;color:#fff;}
+.di{position:absolute;top:18px;left:50%;transform:translateX(-50%);width:120px;height:34px;background:#0a0a0a;border-radius:20px;z-index:50;}
+.ah{background:var(--g1);padding:0 18px;display:flex;align-items:center;height:54px;flex-shrink:0;}
+.ah img{height:26px;width:auto;filter:brightness(0) invert(1);}
+.ah .fallback{font-family:'Playfair Display',serif;font-size:14px;color:#fff;}
+.si{flex:1;background:var(--g1);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:28px 24px;position:relative;overflow:hidden;}
+.sg{position:absolute;border-radius:50%;}
+.sg.a{top:-80px;right:-80px;width:260px;height:260px;background:rgba(201,151,58,0.05);}
+.sg.b{bottom:-60px;left:-60px;width:200px;height:200px;background:rgba(201,151,58,0.04);}
+.slogo{text-align:center;margin-bottom:28px;position:relative;z-index:1;}
+.logo-wrap img{width:180px;height:auto;object-fit:contain;filter:brightness(0) invert(1);display:block;margin:0 auto;}
+.logo-fallback{display:none;font-family:'Playfair Display',serif;font-size:22px;font-weight:400;color:#fff;}
+.divider{width:40px;height:1px;background:rgba(201,151,58,0.4);margin:12px auto 10px;}
+.tagline{font-size:10px;color:rgba(255,255,255,0.45);letter-spacing:0.14em;text-transform:uppercase;font-weight:500;}
+.sc{background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);border-radius:20px;padding:22px;width:100%;position:relative;z-index:1;}
+.sc h2{font-family:'Playfair Display',serif;font-size:18px;font-weight:400;color:#fff;margin-bottom:4px;}
+.sc .sub{font-size:11px;color:rgba(255,255,255,0.42);margin-bottom:18px;line-height:1.55;}
+.fg{margin-bottom:14px;}
+.fg label{display:block;font-size:10px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:rgba(201,151,58,0.8);margin-bottom:6px;}
+.fg input{width:100%;padding:11px 13px;background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.1);border-radius:10px;color:#fff;font-size:13px;font-family:'Inter',sans-serif;outline:none;}
+.fg input::placeholder{color:rgba(255,255,255,0.25);}
+.fg input:focus{border-color:rgba(201,151,58,0.5);}
+.bsi{width:100%;padding:13px;background:#ffffff;border:none;border-radius:10px;color:var(--g1);font-size:13px;font-weight:700;font-family:'Inter',sans-serif;cursor:pointer;letter-spacing:0.03em;}
+.bsi:hover{background:#f0f0f0;}
+
+.change-tag{
+  background:#fff;
+  border-radius:12px;
+  border:1px solid var(--border);
+  padding:12px 16px;
+  margin-top:16px;
+  width:340px;
+}
+.change-tag p{font-size:11px;color:#555;line-height:1.6;}
+.change-tag strong{color:var(--g1);}
+.change-tag .old{color:#999;text-decoration:line-through;}
+.change-tag .new{color:var(--g2);font-weight:600;}
+</style>
+
+<div class="pw">
+  <div class="plbl">Tagline corrected</div>
+  <div class="phone">
+    <div class="side v1"></div><div class="side v2"></div><div class="side v3"></div><div class="side pw2"></div>
+    <div class="pi">
+      <div class="di"></div>
+      <div class="stbar">
+        <div class="stt">9:41</div>
+        <div style="width:120px"></div>
+        <div style="display:flex;gap:5px;align-items:center">
+          <svg width="16" height="12" viewBox="0 0 16 12" fill="none"><rect x="0" y="4" width="3" height="8" rx="1" fill="white"/><rect x="4.5" y="2.5" width="3" height="9.5" rx="1" fill="white"/></svg>
+          <svg width="25" height="12" viewBox="0 0 25 12" fill="none"><rect x="0.5" y="0.5" width="21" height="11" rx="3.5" stroke="white" stroke-opacity="0.35"/><rect x="2" y="2" width="17" height="8" rx="2" fill="white"/></svg>
+        </div>
+      </div>
+
+      <!-- HEADER -->
+      <div class="ah">
+        <img src="/mnt/user-data/uploads/RFC-LOGO-CMYK-Secondary-08.jpg"
+             alt="Rainforest Cruises"
+             onerror="this.style.display='none';this.nextElementSibling.style.display='block'"/>
+        <span class="fallback" style="display:none">Rainforest Cruises</span>
+      </div>
+
+      <!-- SIGN IN -->
+      <div class="si">
+        <div class="sg a"></div><div class="sg b"></div>
+        <div class="slogo">
+          <div class="logo-wrap">
+            <img src="/mnt/user-data/uploads/RFC-LOGO-CMYK-Secondary-08.jpg"
+                 alt="Rainforest Cruises"
+                 onerror="this.style.display='none';document.getElementById('lfb').style.display='block'"/>
+            <div class="logo-fallback" id="lfb">Rainforest Cruises</div>
+          </div>
+          <div class="divider"></div>
+          <!-- ✅ CORRECTED TAGLINE -->
+          <div class="tagline">Artisans of Adventure Travel</div>
+        </div>
+        <div class="sc">
+          <h2>Your voyage awaits</h2>
+          <div class="sub">Every great journey begins with a first step. Enter your details to discover your curated expedition.</div>
+          <div class="fg"><label>Full Name</label><input type="text" placeholder="As on your passport"/></div>
+          <div class="fg"><label>Passport Number</label><input type="text" placeholder="e.g. GK9283761"/></div>
+          <button class="bsi">View My Itinerary</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="change-tag">
+    <p>
+      <span class="old">Artisans of Amazon Expeditions</span><br>
+      <span class="new">Artisans of Adventure Travel</span><br><br>
+      Updated in both the <strong>sign-in screen</strong> and the <strong>app header</strong>. Remember to do a quick find-and-replace in your HTML file before uploading to GitHub.
+    </p>
+  </div>
+</div>
